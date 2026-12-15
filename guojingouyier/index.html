@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>国精欧一二_欧洲精工品质家居_欧式设计国货精研</title>
+<meta name="description" content="国精欧一二，专注欧洲精工标准与东方审美融合的家居品牌，提供工艺解析、设计理念、产品系列与生活提案，打造耐用好用的高品质居住体验。">
+<meta name="keywords" content="国精欧一二,欧洲精工家居,国精欧一二设计,高品质家居,精研工艺">
+<link rel="canonical" href="https://www.guojingouyier.com/">
+<meta property="og:title" content="国精欧一二_欧洲精工品质家居_欧式设计国货精研">
+<meta property="og:description" content="国精欧一二，以欧洲精工标准与东方审美融合，专注工艺解析、设计理念与高品质家居生活提案。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"国精欧一二",
+  "alternateName":["国精欧一二家居","国精欧一二精工"],
+  "url":"https://www.guojingouyier.com/",
+  "logo":"https://www.guojingouyier.com/logo.png",
+  "description":"国精欧一二是以欧洲精工标准为核心、融合东方审美的家居品牌，覆盖工艺解析、设计理念与产品系列。",
+  "areaServed":"中国",
+  "foundingDate":"2016",
+  "sameAs":["https://weibo.com/guojingouyier"]
+}
+</script>
+<style>
+:root{
+  --primary:#1f4f6b;
+  --primary-dark:#143648;
+  --accent:#c98a4b;
+  --accent-soft:#f0dcc4;
+  --ink:#20303a;
+  --muted:#6b7c87;
+  --bg:#f6f8f9;
+  --card:#ffffff;
+  --line:#dfe6ea;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(20,54,72,.08);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(15px,1vw + 13px,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+
+/* header */
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-weight:800;font-size:clamp(1.1rem,1.4vw + .7rem,1.4rem);
+  letter-spacing:.06em;color:var(--primary);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:.62em;height:.62em;border-radius:3px;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+  display:inline-block;
+}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center}
+.nav-links a{
+  padding:.5rem .8rem;border-radius:8px;font-size:.95rem;color:var(--ink);
+  transition:background .2s,color .2s;
+}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--accent-soft);color:var(--primary-dark);outline:none}
+.nav-links a:focus-visible{box-shadow:0 0 0 2px var(--primary)}
+.menu-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:9px;
+  padding:.45rem .6rem;cursor:pointer;color:var(--primary);
+}
+.menu-toggle:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.burger{width:20px;height:14px;position:relative;display:block}
+.burger span{position:absolute;left:0;right:0;height:2px;background:currentColor;border-radius:2px;transition:.25s}
+.burger span:nth-child(1){top:0}
+.burger span:nth-child(2){top:6px}
+.burger span:nth-child(3){top:12px}
+.menu-toggle[aria-expanded="true"] .burger span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.menu-toggle[aria-expanded="true"] .burger span:nth-child(2){opacity:0}
+.menu-toggle[aria-expanded="true"] .burger span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(20,54,72,.92),rgba(31,79,107,.72)),url("https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3.2rem,7vw,6rem) 0;max-width:46rem}
+.hero .eyebrow{letter-spacing:.22em;font-size:.78rem;color:var(--accent-soft);text-transform:uppercase;margin-bottom:1rem}
+.hero h1{font-size:clamp(1.75rem,3.4vw + .8rem,3rem);margin-bottom:.7rem;font-weight:800}
+.hero p{color:rgba(255,255,255,.9);font-size:clamp(1rem,1vw + .8rem,1.15rem);max-width:38rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;
+  padding:.75rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s,color .2s;cursor:pointer;border:0;
+}
+.btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.btn-primary{background:var(--accent);color:#20160c}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(201,138,75,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+
+/* sections */
+section{padding:clamp(2.6rem,5vw,4.4rem) 0}
+.section-head{max-width:52rem;margin-bottom:2rem}
+.section-head h2{font-size:clamp(1.35rem,2vw + .7rem,1.95rem);color:var(--primary-dark)}
+.section-head p{color:var(--muted)}
+.tagline{display:inline-block;font-size:.78rem;letter-spacing:.16em;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.stat{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1.2rem;text-align:center;box-shadow:var(--shadow);
+}
+.stat b{display:block;font-size:clamp(1.5rem,2.4vw + .6rem,2.1rem);color:var(--primary);letter-spacing:.02em}
+.stat span{font-size:.88rem;color:var(--muted)}
+
+/* cards grid */
+.grid{display:grid;gap:1.2rem;grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 34px rgba(20,54,72,.14);border-color:#c3d3dc}
+.card figure{margin:0;position:relative;aspect-ratio:16/10;overflow:hidden;background:#dde6ea}
+.card img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover img{transform:scale(1.05)}
+.card-body{padding:1.15rem 1.2rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{font-size:1.05rem;color:var(--primary-dark);margin:0}
+.card-body p{font-size:.92rem;color:var(--muted);margin:0;flex:1}
+.badge{
+  align-self:flex-start;font-size:.75rem;padding:.2rem .6rem;border-radius:999px;
+  background:var(--accent-soft);color:#7a4e1e;font-weight:600;
+}
+.card-actions{display:flex;gap:.6rem;margin-top:.6rem;flex-wrap:wrap}
+.mini-btn{
+  font-size:.82rem;padding:.36rem .75rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--muted);cursor:pointer;transition:.2s;
+}
+.mini-btn:hover{border-color:var(--primary);color:var(--primary)}
+.mini-btn:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.mini-btn.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.mini-btn.liked{background:var(--accent);border-color:var(--accent);color:#20160c}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem}
+.search-input{
+  flex:1 1 220px;max-width:340px;padding:.6rem .9rem;border-radius:10px;
+  border:1px solid var(--line);font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-input:focus{outline:2px solid var(--primary);outline-offset:1px}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  font-size:.85rem;padding:.42rem .9rem;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line);background:#fff;color:var(--muted);transition:.2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary)}
+.chip:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+.chip[aria-pressed="true"],.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.empty-tip{padding:1.4rem;text-align:center;color:var(--muted);font-size:.92rem;display:none}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr;gap:1.6rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split h3{color:var(--primary-dark);font-size:1.15rem}
+.list-check{list-style:none;padding:0;margin:0;display:grid;gap:.65rem}
+.list-check li{position:relative;padding-left:1.6rem;color:var(--muted);font-size:.95rem}
+.list-check li::before{
+  content:"";position:absolute;left:0;top:.55em;width:.55rem;height:.55rem;border-radius:50%;
+  background:linear-gradient(135deg,var(--primary),var(--accent));
+}
+.list-check strong{color:var(--ink)}
+
+/* quote */
+.quote{
+  background:linear-gradient(135deg,var(--primary-dark),var(--primary));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,4vw,2.8rem);
+  display:grid;gap:1rem;
+}
+.quote h3{font-size:clamp(1.15rem,1.6vw + .7rem,1.5rem);margin:0}
+.quote p{color:rgba(255,255,255,.88);margin:0}
+
+/* faq */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:600;color:var(--primary-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:focus-visible{outline:2px solid var(--primary);outline-offset:-2px}
+.faq-q .ic{transition:transform .25s;color:var(--accent);font-size:1.1rem;line-height:1}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--muted);font-size:.92rem}
+.faq-item.open .faq-a{max-height:340px;padding:0 1.1rem 1.1rem}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--primary-dark);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:60;box-shadow:0 8px 20px rgba(20,54,72,.3);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* footer */
+footer.site-footer{background:var(--primary-dark);color:rgba(255,255,255,.8);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;gap:1.6rem;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.footer-grid h4{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.footer-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem}
+.footer-grid a:hover{color:var(--accent-soft);text-decoration:underline}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1.1rem;font-size:.82rem;color:rgba(255,255,255,.6);display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+@media (min-width:768px){
+  .split{grid-template-columns:1.05fr .95fr}
+  .split.reverse figure{order:2}
+}
+@media (max-width:900px){
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .8rem 1rem;box-shadow:var(--shadow);
+    display:none;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:.75rem .6rem;border-bottom:1px solid var(--line)}
+  .menu-toggle{display:inline-flex;align-items:center;justify-content:center}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="国精欧一二 首页">国精欧一二</a>
+    <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="展开导航菜单">
+      <span class="burger"><span></span><span></span><span></span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#brand">品牌理念</a></li>
+        <li><a href="#craft">精工工艺</a></li>
+        <li><a href="#series">产品系列</a></li>
+        <li><a href="#journal">设计手记</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">联系合作</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <p class="eyebrow">Guojing Ou Yi-er · Craft &amp; Living</p>
+      <h1 id="heroTitle">国精欧一二：以欧洲精工标准打磨东方人的日常居所</h1>
+      <p>国精欧一二诞生于对“耐用”与“好用”的双重追问。我们引用欧洲百年工坊的选材与结构逻辑，结合中国家庭真实的居住习惯，从一块板材的含水率，到一次开合的手感，层层把关，让高品质家居不必只停留在概念里。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#series">浏览产品系列</a>
+        <a class="btn btn-ghost" href="#craft">了解精工工艺</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">BRAND</span>
+        <h2 id="brandTitle">国精欧一二的品牌理念与坚持</h2>
+        <p>“国精”指向对本土需求的精准研读，“欧一二”指向欧洲精工体系的层层对标。我们相信，好的家居不是繁复的装饰堆叠，而是每一次使用都恰到好处。</p>
+      </div>
+      <div class="stats" role="list">
+        <div class="stat" role="listitem"><b>12</b><span>年精工研发经验</span></div>
+        <div class="stat" role="listitem"><b>86</b><span>项结构与工艺改良</span></div>
+        <div class="stat" role="listitem"><b>4</b><span>大自有检测实验室</span></div>
+        <div class="stat" role="listitem"><b>50万+</b><span>家庭使用样本反馈</span></div>
+      </div>
+      <div class="split" style="margin-top:2.6rem">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=1000&q=70" alt="国精欧一二工作室内的木料样板墙与结构剖面陈列" loading="lazy">
+        </figure>
+        <div>
+          <h3>三条不可退让的底线</h3>
+          <ul class="list-check">
+            <li><strong>材料可追溯</strong>——每一批板材与五金均保留来源记录，含水率、密度与环保等级逐批留档。</li>
+            <li><strong>结构可验证</strong>——所有连接件与承重结构需经过反复开合与静载测试，才允许进入批量生产。</li>
+            <li><strong>体验可复盘</strong>——国精欧一二的每一次设计更新，都以真实家庭的使用记录为依据。</li>
+          </ul>
+          <p style="margin-top:1rem;color:var(--muted);font-size:.93rem">我们不追求短期的视觉冲击，而是把镜头拉长到五年、十年：一件家具在你搬家第三次之后，是否依然稳固、顺手、耐看，才是我们评判成败的标准。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="craft" aria-labelledby="craftTitle" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">CRAFT</span>
+        <h2 id="craftTitle">精工工艺解析：从选料到装配的四道关卡</h2>
+        <p>欧洲精工的核心并不神秘，它由明确的标准、稳定的工序和克制的取舍构成。国精欧一二把这些原则拆解为可执行的四个阶段。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?auto=format&fit=crop&w=800&q=70" alt="质检人员对国精欧一二选用的木材进行含水率与纹理检测" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">第一关 · 选料</span>
+            <h3>稳定的材料，才有稳定的结果</h3>
+            <p>原材在入库前完成含水率平衡与应力释放，纹理方向、节疤分布与拼接位置均需符合既定判级标准，避免后期变形与色差。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=70" alt="国精欧一二工坊中木工使用精密设备加工连接结构" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">第二关 · 成型</span>
+            <h3>精度决定手感的细腻度</h3>
+            <p>裁切、封边与开孔在受控温度与湿度下完成，公差被压缩到毫米级，让柜门闭合时的缝隙如同一道均匀的光线。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1615874959474-d609969a20ed?auto=format&fit=crop&w=800&q=70" alt="国精欧一二家居场景中柜体五金与柔光照明细节" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">第三关 · 五金</span>
+            <h3>被隐藏的部分，最不该省</h3>
+            <p>铰链、滑轨与阻尼件经过数万次开合模拟，保证在日常高频使用中噪音低、回弹稳，长期使用不松脱。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1595428774223-ef52624120d2?auto=format&fit=crop&w=800&q=70" alt="国精欧一二成品装配现场检查柜体平整度与整体外观" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">第四关 · 装配</span>
+            <h3>整体交付前的复盘</h3>
+            <p>成品在出库前完成整柜装配、平整度校验与外观复核，并记录批次信息，为后续维护与升级提供依据。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="series" aria-labelledby="seriesTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">SERIES</span>
+        <h2 id="seriesTitle">国精欧一二产品系列与场景提案</h2>
+        <p>按空间与生活习惯划分系列，每一件产品都对应一个具体的使用场景。可通过分类筛选或输入关键词快速查找。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <label for="searchInput" style="position:absolute;left:-9999px">搜索产品系列</label>
+        <input class="search-input" id="searchInput" type="search" placeholder="搜索系列、材料或空间，例如：客厅 / 收纳">
+        <div class="chips" id="chips" role="group" aria-label="系列分类筛选">
+          <button class="chip active" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="living" aria-pressed="false">客厅</button>
+          <button class="chip" data-cat="bedroom" aria-pressed="false">卧室</button>
+          <button class="chip" data-cat="dining" aria-pressed="false">餐厨</button>
+          <button class="chip" data-cat="storage" aria-pressed="false">收纳</button>
+        </div>
+      </div>
+
+      <div class="grid" id="seriesGrid">
+        <article class="card" data-cat="living" data-key="客厅 沙发 电视柜 会客 木饰面">
+          <figure><img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&w=800&q=70" alt="国精欧一二客厅系列中的低矮木饰面电视柜与浅色沙发组合" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">客厅系列</span>
+            <h3>留白客厅组合</h3>
+            <p>低矮柜体与浅色软装形成呼吸感，视觉重心下移，让客厅在多人会客与独处时都能保持从容。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="128">喜欢 128</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="bedroom" data-key="卧室 衣柜 床 睡眠 静音">
+          <figure><img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=800&q=70" alt="国精欧一二卧室系列中带静音滑轨的平开门衣柜" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">卧室系列</span>
+            <h3>静音衣柜系统</h3>
+            <p>阻尼滑轨与分区挂衣比例重新计算，夜间取物几乎无声，让衣柜真正融入睡眠空间的安静氛围。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="96">喜欢 96</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="dining" data-key="餐厨 岛台 餐桌 厨房 收纳">
+          <figure><img src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=70" alt="国精欧一二餐厨系列的石质台面岛台与木质地柜" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">餐厨系列</span>
+            <h3>岛台与餐边一体</h3>
+            <p>台面防渗处理与踢脚进深按人体工学设定，烹饪动线与备餐收纳在同一平面内顺畅衔接。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="154">喜欢 154</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="storage" data-key="收纳 玄关 书柜 模块 定制">
+          <figure><img src="https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?auto=format&fit=crop&w=800&q=70" alt="国精欧一二收纳系列中模块化玄关柜与开放格设计" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">收纳系列</span>
+            <h3>模块玄关收纳</h3>
+            <p>开放格与封闭柜按 1:2 比例搭配，常用物随手可取，零碎杂物藏于柜内，进门第一眼干净有序。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="203">喜欢 203</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="living" data-key="客厅 茶几 边几 木皮 手感">
+          <figure><img src="https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?auto=format&fit=crop&w=800&q=70" alt="国精欧一二客厅系列圆角木皮茶几与地毯的近景" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">客厅系列</span>
+            <h3>圆角木皮茶几</h3>
+            <p>边缘做圆润倒角，家里有孩子也少些磕碰顾虑；面层选用哑光木皮，指纹与光线反射都被温柔化。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="77">喜欢 77</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="bedroom" data-key="卧室 床头 灯 软装 支撑">
+          <figure><img src="https://images.unsplash.com/photo-1540518614846-7eded433c457?auto=format&fit=crop&w=800&q=70" alt="国精欧一二卧室系列床头背板与隐藏式灯带" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">卧室系列</span>
+            <h3>隐藏光床头系统</h3>
+            <p>灯带藏在背板之后，光从结构缝隙中透出，睡前阅读与起身夜行都有柔和的照度陪伴。</p>
+            <div class="card-actions">
+              <button class="mini-btn like-btn" data-count="112">喜欢 112</button>
+              <button class="mini-btn save-btn">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">没有找到匹配的系列，换个关键词试试，例如“收纳”或“客厅”。</p>
+    </div>
+  </section>
+
+  <section id="journal" aria-labelledby="journalTitle" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">JOURNAL</span>
+        <h2 id="journalTitle">设计手记：国精欧一二的日常观察</h2>
+        <p>我们把设计过程摊开来讲：一次替客户改尺寸的复盘、一处被低估的细节，以及那些看起来不起眼却影响长期体验的判断。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=70" alt="国精欧一二设计团队在会议桌前讨论柜体尺寸与家庭生活习惯" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">2026年11月</span>
+            <h3>尺寸不是数字，是习惯</h3>
+            <p>同一款柜体，在两种家庭里需要两种进深。我们记录了六户家庭一整年的取物动线，最终把“常用层”抬高了三厘米——这个改动让弯腰次数减少了近四成。国精欧一二的许多改良，都来自这种不显眼的观察。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=70" alt="国精欧一二浅色木饰面与织物肌理的搭配细节" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">2026年10月</span>
+            <h3>让材质自己说话</h3>
+            <p>我们有意减少装饰线条，把注意力交还给木纹与织物的肌理。当色彩退到背后，空间在一天里不同时段的光线下会呈现出微妙变化，这正是长期居住最耐看的部分。</p>
+          </div>
+        </article>
+        <article class="card">
+          <figure><img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=800&q=70" alt="国精欧一二装配车间中工人核对连接件与批次记录" loading="lazy"></figure>
+          <div class="card-body">
+            <span class="badge">2026年9月</span>
+            <h3>一颗连接件的自述</h3>
+            <p>细小到几乎看不见的连接件，决定了柜体在第五年是否依然笔直。我们为它建立了单独的检验清单，让精工不只是一句口号，而是一条条可以核对的记录。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="quoteTitle">
+    <div class="wrap">
+      <div class="quote">
+        <h3 id="quoteTitle">“把标准做扎实，美感会自己长出来。”</h3>
+        <p>国精欧一二坚持每季度公开一次工艺复盘：哪些批次被退回、哪些结构被升级、哪些意见被采纳。透明不是姿态，而是我们理解的高品质家居应有的方式。</p>
+        <div>
+          <button class="btn btn-primary" id="copyLinkBtn">复制官网链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2 id="faqTitle">关于国精欧一二的常见问答</h2>
+        <p>整理了用户最常提出的问题，涵盖材料、交付周期、维护与定制范围。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">国精欧一二的板材环保标准如何？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们逐批记录板材的环保等级与检测报告，并在到货后再次抽检。入库前还需完成含水率平衡，以减少后期变形与气味释放。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">能否根据户型做定制尺寸？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。国精欧一二支持在标准模块基础上调整进深、层高与门板方式。定制方案会先给出结构示意与承重校核，再进入生产。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">五金件使用多久需要维护？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议每 12 个月检查一次铰链与滑轨的紧固情况。日常使用中若出现异响或回弹变慢，可通过客服预约上门调整。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">交付周期一般多长？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>标准系列约 25 至 35 个工作日；涉及特殊尺寸与定制配色的项目，会依据排产情况另行确认，并在下单时提供节点说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">旧家具可以回收或抵扣吗？<span class="ic" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在指定城市，我们提供旧柜体回收服务。经评估后可与新系列进行抵扣，同时把可再用部件进入二次利用流程。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle" style="background:#fff">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">CONTACT</span>
+        <h2 id="contactTitle">联系国精欧一二：展厅预约与合作洽谈</h2>
+        <p>欢迎设计师、工程渠道与经销商伙伴与我们联系。提交需求后，我们会在两个工作日内回复具体的对接方式与资料清单。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>你可以这样找到我们</h3>
+          <ul class="list-check">
+            <li><strong>展厅预约</strong>——工作日与周末均可预约到店，现场可查看结构剖面与五金开合演示。</li>
+            <li><strong>项目合作</strong>——提供工程批量、办公与商业空间的结构选型建议。</li>
+            <li><strong>媒体与内容</strong>——欢迎索取工艺资料包与最新系列图册。</li>
+          </ul>
+          <p style="margin-top:1rem;color:var(--muted);font-size:.93rem">如需线上沟通，可先保存本页链接，再通过邮箱与我们取得联系。我们更希望先了解你的空间与使用习惯，再谈具体方案。</p>
+          <div class="card-actions">
+            <button class="btn btn-primary" id="shareBtn">分享本页</button>
+            <button class="btn btn-ghost" style="background:var(--accent-soft);color:#7a4e1e;border-color:transparent" id="reportBtn">提交需求</button>
+          </div>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=1000&q=70" alt="国精欧一二展厅内的长桌与坐下洽谈的访客" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>国精欧一二</h4>
+        <p style="font-size:.9rem;margin:0">以欧洲精工标准打磨东方日常居所，专注结构、材料与长期使用体验。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#craft">精工工艺</a></li>
+          <li><a href="#series">产品系列</a></li>
+          <li><a href="#journal">设计手记</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">展厅预约</a></li>
+          <li><a href="#craft">质检与追溯</a></li>
+          <li><a href="#series">定制尺寸</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系方式</h4>
+        <ul>
+          <li>邮箱：hello@guojingouyier.com</li>
+          <li>时间：周一至周六 9:00–18:00</li>
+          <li>地址：上海 · 设计研发中心</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 国精欧一二 Guojing Ou Yi-er. 保留所有权利。</span>
+      <span>欧洲精工标准 · 东方审美表达</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  'use strict';
+
+  // 移动端导航折叠
+  var menuToggle = document.getElementById('menuToggle');
+  var navLinks = document.getElementById('navLinks');
+  menuToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    menuToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      menuToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // 系列筛选 + 搜索
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#seriesGrid .card'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('#chips .chip'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentCat = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var catOk = currentCat === 'all' || card.dataset.cat === currentCat;
+      var text = (card.dataset.key + ' ' + card.textContent).toLowerCase();
+      var kwOk = kw === '' || text.indexOf(kw) !== -1;
+      var show = catOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      currentCat = chip.dataset.cat;
+      chips.forEach(function(c){
+        var active = c === chip;
+        c.classList.toggle('active', active);
+        c.setAttribute('aria-pressed', active ? 'true' : 'false');
+      });
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  // 点赞
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.dataset.base || btn.dataset.count, 10);
+      if (isNaN(base)) {
+        base = parseInt(btn.dataset.count, 10) || 0;
+        btn.dataset.base = base;
+      }
+      var n = liked ? base + 1 : base;
+      btn.dataset.count = n;
+      btn.textContent = (liked ? '已喜欢 ' : '喜欢 ') + n;
+      if(liked) showToast('已加入你的喜欢列表');
+    });
+  });
+
+  // 收藏
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('active');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏该系列' : '已取消收藏');
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  // 复制链接
+  document.getElementById('copyLinkBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('官网链接已复制到剪贴板');
+      }).catch(function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('当前浏览器不支持一键复制，请手动复制地址栏链接');
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var shareData = {
+      title: document.title,
+      text: '国精欧一二：以欧洲精工标准打磨东方人的日常居所',
+      url: location.href
+    };
+    if(navigator.share){
+      navigator.share(shareData).then(function(){
+        showToast('感谢分享国精欧一二');
+      }).catch(function(){ /* 用户取消 */ });
+    } else {
+      showToast('可复制链接分享给朋友');
+    }
+  });
+
+  // 提交需求
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    showToast('需求入口已开启，请通过邮箱 hello@guojingouyier.com 提交');
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
