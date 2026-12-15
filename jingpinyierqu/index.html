@@ -1,0 +1,859 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>靖品一二区_靖品一二区官网_靖品一二区品牌与社区服务</title>
+<meta name="description" content="靖品一二区品牌官网，提供靖品一二区产品体系、社区服务、资讯动态与常见问题解答，了解靖品一二区的品质标准与生活方式。">
+<meta name="keywords" content="靖品一二区,靖品一二区官网,靖品一二区品牌,靖品一二区产品,靖品一二区服务">
+<link rel="canonical" href="https://www.jingpin-yierqu.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "靖品一二区",
+  "url": "https://www.jingpin-yierqu.com/",
+  "logo": "https://www.jingpin-yierqu.com/logo.png",
+  "description": "靖品一二区品牌官网，专注品质生活与社区服务，提供靖品一二区产品体系、资讯动态与常见问题解答。",
+  "sameAs": ["https://weibo.com/jingpinyierqu", "https://www.xiaohongshu.com/jingpinyierqu"]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5c8b;
+  --brand-deep:#164466;
+  --brand-light:#e8f1f7;
+  --accent:#c9852b;
+  --accent-soft:#f7ecdb;
+  --ink:#1c2a33;
+  --ink-2:#3d5260;
+  --muted:#6b7f8d;
+  --line:#dbe4ea;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(20,50,80,.10);
+  --shadow-sm:0 4px 14px rgba(20,50,80,.08);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;transition:color .25s ease;}
+a:hover,a:focus{color:var(--accent);}
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+h1,h2,h3,h4{line-height:1.3;color:var(--brand-deep);margin:0 0 .6em;}
+h1{font-size:clamp(1.8rem,4.4vw,3rem);letter-spacing:.02em;}
+h2{font-size:clamp(1.4rem,2.8vw,2.1rem);}
+h3{font-size:clamp(1.1rem,2vw,1.35rem);}
+p{margin:0 0 1em;color:var(--ink-2);}
+
+.container{width:min(1160px,92vw);margin:0 auto;}
+
+/* ---------- Header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  padding:.85rem 0;
+}
+.logo{
+  font-size:clamp(1.15rem,2.4vw,1.5rem);
+  font-weight:800;letter-spacing:.06em;
+  color:var(--brand-deep);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo::before{
+  content:"";width:12px;height:26px;border-radius:3px;
+  background:linear-gradient(160deg,var(--brand),var(--accent));
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;
+  background:var(--brand-light);border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--brand-deep);
+  font-size:.95rem;font-weight:600;
+}
+.main-nav ul{list-style:none;display:flex;gap:.4rem;margin:0;padding:0;flex-wrap:wrap;}
+.main-nav a{
+  display:inline-block;padding:.45rem .8rem;border-radius:9px;
+  font-size:.95rem;font-weight:600;color:var(--ink-2);
+  transition:background .25s ease,color .25s ease;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-deep);}
+.main-nav a.active{background:var(--brand);color:#fff;}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(130deg,var(--brand-deep) 0%,var(--brand) 55%,#2b7bb1 100%);
+  color:#fff;
+  padding:clamp(3rem,8vw,6rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% 30%;
+  width:70vw;height:70vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(201,133,43,.35),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{position:relative;z-index:1;display:grid;gap:2.2rem;grid-template-columns:1fr;}
+.hero-rank{display:inline-flex;align-items:center;gap:.5rem;background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:.3rem .9rem;font-size:.85rem;letter-spacing:.08em;}
+.hero h1{color:#fff;margin-top:1rem;}
+.hero-lead{color:rgba(255,255,255,.9);font-size:clamp(1rem,1.6vw,1.15rem);max-width:56ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem;}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s ease,box-shadow .25s ease,background .25s ease;
+  font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 22px rgba(201,133,43,.4);}
+.btn-primary:hover,.btn-primary:focus{background:#b5731f;color:#fff;transform:translateY(-2px);}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--brand-deep);transform:translateY(-2px);}
+.hero-stats{
+  display:grid;grid-template-columns:repeat(2,1fr);gap:1rem;margin-top:2rem;
+}
+.stat{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);
+  border-radius:var(--radius);padding:1rem 1.1rem;
+}
+.stat strong{display:block;font-size:clamp(1.3rem,3vw,1.9rem);color:#fff;line-height:1.2;}
+.stat span{font-size:.85rem;color:rgba(255,255,255,.82);}
+
+/* ---------- Sections ---------- */
+section{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+.section-head{max-width:70ch;margin-bottom:2rem;}
+.section-head .eyebrow{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.16em;
+  color:var(--accent);background:var(--accent-soft);padding:.25rem .75rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head p{font-size:1.02rem;}
+
+/* ---------- Intro cards ---------- */
+.card-grid{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow-sm);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d7e6;}
+.card h3{margin-bottom:.5rem;}
+.card .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);
+  background:var(--brand-light);padding:.2rem .6rem;border-radius:6px;margin-bottom:.7rem;
+}
+.card p{font-size:.95rem;margin-bottom:0;}
+
+/* ---------- Solutions ---------- */
+.solution-grid{display:grid;gap:1.2rem;grid-template-columns:1fr;}
+.solution{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:var(--shadow-sm);
+  transition:transform .25s ease,box-shadow .25s ease;
+  display:flex;flex-direction:column;
+}
+.solution:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+.solution img{aspect-ratio:16/9;object-fit:cover;width:100%;}
+.solution-body{padding:1.3rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.solution-body h3{margin:0;}
+.solution-body p{font-size:.94rem;margin:0;}
+.solution-body .meta{margin-top:auto;font-size:.8rem;color:var(--muted);}
+
+/* ---------- Filter / tools ---------- */
+.tools{
+  display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;justify-content:space-between;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1rem;box-shadow:var(--shadow-sm);margin-bottom:1.6rem;
+}
+.toolbar-left{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;}
+.search-box{position:relative;flex:1 1 220px;min-width:180px;}
+.search-box input{
+  width:100%;padding:.62rem .9rem .62rem 2.2rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.92rem;font-family:inherit;
+  background:var(--bg);color:var(--ink);
+}
+.search-box input:focus{background:#fff;border-color:var(--brand);}
+.search-box::before{
+  content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.7;
+}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem .95rem;border-radius:999px;font-size:.88rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .2s ease;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.filter-status{font-size:.88rem;color:var(--muted);}
+
+/* ---------- News list ---------- */
+.news-list{display:grid;gap:1.1rem;grid-template-columns:1fr;}
+.news-item{
+  display:grid;grid-template-columns:1fr;gap:1rem;
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow-sm);
+  transition:border-color .25s ease,transform .25s ease;
+}
+.news-item:hover{border-color:#c3d7e6;transform:translateY(-2px);}
+.news-item img{border-radius:10px;aspect-ratio:16/10;object-fit:cover;width:100%;}
+.news-meta{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;font-size:.8rem;color:var(--muted);margin-bottom:.4rem;}
+.news-meta .badge{background:var(--brand-light);color:var(--brand-deep);padding:.15rem .55rem;border-radius:6px;font-weight:700;}
+.news-item h3{font-size:1.08rem;margin-bottom:.4rem;}
+.news-item p{font-size:.93rem;margin-bottom:.8rem;}
+.news-actions{display:flex;flex-wrap:wrap;gap:.5rem;}
+.mini-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.35rem .85rem;font-size:.82rem;font-weight:600;
+  cursor:pointer;font-family:inherit;transition:all .2s ease;
+}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:#a5671a;}
+.mini-btn.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-deep);}
+.mini-btn .icon{font-size:.9em;}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.8rem;max-width:900px;}
+.faq details{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.2rem 1.1rem;box-shadow:var(--shadow-sm);
+  transition:border-color .2s ease;
+}
+.faq details[open]{border-color:var(--brand);}
+.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-deep);padding:.9rem 0;
+  list-style:none;display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"＋";color:var(--accent);font-weight:700;font-size:1.1rem;}
+.faq details[open] summary::after{content:"－";}
+.faq p{font-size:.94rem;margin:0 0 1rem;}
+
+/* ---------- CTA / contact ---------- */
+.cta{
+  background:linear-gradient(135deg,var(--brand-deep),var(--brand));
+  border-radius:20px;padding:clamp(1.8rem,4vw,3rem);
+  color:#fff;display:grid;gap:1.6rem;grid-template-columns:1fr;
+}
+.cta h2{color:#fff;}
+.cta p{color:rgba(255,255,255,.88);}
+.contact-form{display:grid;gap:.8rem;}
+.contact-form label{font-size:.85rem;font-weight:600;color:rgba(255,255,255,.9);}
+.contact-form input,.contact-form textarea{
+  width:100%;padding:.7rem .9rem;border-radius:10px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:.92rem;
+}
+.contact-form input::placeholder,.contact-form textarea::placeholder{color:rgba(255,255,255,.6);}
+.contact-form input:focus,.contact-form textarea:focus{background:rgba(255,255,255,.2);}
+.form-note{font-size:.8rem;color:rgba(255,255,255,.7);}
+
+/* ---------- Footer ---------- */
+.site-footer{background:#12303f;color:#c9d8e2;padding:2.6rem 0 1.6rem;margin-top:0;}
+.footer-grid{display:grid;gap:1.8rem;grid-template-columns:1fr;}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;}
+.site-footer a{color:#c9d8e2;font-size:.9rem;}
+.site-footer a:hover,.site-footer a:focus{color:var(--accent-soft);}
+.footer-brand p{font-size:.9rem;color:#a9bcc8;max-width:38ch;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa6b4;
+}
+
+/* ---------- Toast / top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:150;
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand-deep);font-size:1rem;font-weight:700;
+  cursor:pointer;box-shadow:var(--shadow-sm);
+  opacity:0;transform:translateY(12px);pointer-events:none;
+  transition:opacity .3s ease,transform .3s ease,background .2s ease;
+}
+.to-top.show{opacity:1;transform:translateY(0);pointer-events:auto;}
+.to-top:hover,.to-top:focus{background:var(--brand);color:#fff;}
+
+/* ---------- Reveal animation ---------- */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s ease;}
+.reveal.in{opacity:1;transform:none;}
+
+/* ---------- Responsive ---------- */
+@media (min-width:640px){
+  .hero-stats{grid-template-columns:repeat(4,1fr);}
+  .card-grid{grid-template-columns:repeat(2,1fr);}
+  .news-item{grid-template-columns:220px 1fr;}
+  .contact-form{grid-template-columns:1fr 1fr;}
+  .contact-form .full{grid-column:1/-1;}
+}
+@media (min-width:900px){
+  .solution-grid{grid-template-columns:repeat(3,1fr);}
+  .card-grid{grid-template-columns:repeat(3,1fr);}
+  .cta{grid-template-columns:1.1fr 1fr;align-items:center;}
+  .footer-grid{grid-template-columns:1.6fr 1fr 1fr 1fr;}
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem;}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:.8rem 6vw 1.2rem;
+  }
+  .main-nav.open{display:block;}
+  .main-nav ul{flex-direction:column;gap:.2rem;}
+  .main-nav a{display:block;padding:.7rem .8rem;font-size:1rem;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+  .reveal{opacity:1;transform:none;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="靖品一二区 首页">靖品一二区</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">品牌理念</a></li>
+        <li><a href="#solutions">产品体系</a></li>
+        <li><a href="#news">社区资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-rank">品质生活 · 社区服务 · 长期主义</span>
+        <h1 id="hero-title">靖品一二区：让日常品质成为可持续的生活方式</h1>
+        <p class="hero-lead">
+          靖品一二区围绕居住品质、社区服务与生活方式三大主线，构建从产品标准到服务落地的完整体系。
+          我们相信，真正的高品质不是一次性交付，而是日复一日的稳定体验：可查证的工艺标准、可感知的服务温度，以及可持续的社区关系。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#solutions">查看产品体系</a>
+          <a class="btn btn-ghost" href="#contact">预约服务咨询</a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="靖品一二区核心数据">
+        <div class="stat"><strong>12年</strong><span>品质交付经验</span></div>
+        <div class="stat"><strong>86项</strong><span>工艺与服务标准</span></div>
+        <div class="stat"><strong>3.2万+</strong><span>服务家庭数量</span></div>
+        <div class="stat"><strong>98.6%</strong><span>用户满意度回访</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="container" aria-labelledby="about-title">
+    <div class="section-head reveal">
+      <span class="eyebrow">品牌理念</span>
+      <h2 id="about-title">靖品一二区坚持的四个品质支点</h2>
+      <p>
+        靖品一二区的品牌底色来自对“细节可靠度”的长期执念。我们把品质拆解为可执行、可检验、可复盘的四个支点，
+        让每一次服务都有依据，让每一处交付都能被时间验证。
+      </p>
+    </div>
+    <div class="card-grid">
+      <article class="card reveal">
+        <span class="tag">标准先行</span>
+        <h3>可量化的品质标准</h3>
+        <p>
+          靖品一二区建立覆盖选材、施工、验收、维保的闭环标准，86 项工艺节点全部留痕。每一项标准都对应明确的验收动作，
+          避免“凭经验判断”，让品质表达从形容词变成可查记录。
+        </p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">服务可控</span>
+        <h3>可追溯的响应机制</h3>
+        <p>
+          从报修登记到工单闭环，靖品一二区服务系统对每个节点设定响应时限。日常小修 24 小时内响应、专项问题 48 小时内给出方案，
+          服务完成后由用户确认，形成完整的服务档案。
+        </p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">社区共生</span>
+        <h3>可参与的社区关系</h3>
+        <p>
+          靖品一二区把社区当作长期陪伴的对象，按季度组织邻里活动、便民服务日与公共空间维护计划。
+          商户、住户与物业在同一张协作桌上前置沟通，减少误解成本。
+        </p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">绿色用材</span>
+        <h3>可选择的低碳方案</h3>
+        <p>
+          在靖品一二区的产品体系中，环保用材与节能设备均标注来源与等级，并提供对比说明。
+          用户可以在预算、耐用性与环保等级之间做清晰的取舍，而不是被动接受单一答案。
+        </p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">透明沟通</span>
+        <h3>可复盘的项目记录</h3>
+        <p>
+          靖品一二区对每个项目保留过程影像与验收单据，交付时一并移交。用户可据此核对施工节点，
+          也为后续维护与二次改造提供可靠基础。
+        </p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">人才梯队</span>
+        <h3>可培养的服务团队</h3>
+        <p>
+          靖品一二区将服务人员纳入统一培训体系，围绕沟通规范、应急处理、专业工艺三条线进行季度考核，
+          并以用户评价作为考核权重的重要来源。
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section id="solutions" class="container" aria-labelledby="solutions-title">
+    <div class="section-head reveal">
+      <span class="eyebrow">产品与服务</span>
+      <h2 id="solutions-title">靖品一二区产品体系：从空间到服务的完整方案</h2>
+      <p>
+        靖品一二区把产品分成三类场景，分别对应新建入住、日常维护与品质升级。三类场景共享同一套品质标准与服务响应机制，
+        但组合方式与投入周期各不相同。
+      </p>
+    </div>
+    <div class="solution-grid">
+      <article class="solution reveal">
+        <img src="https://picsum.photos/seed/jpyq1/640/360" alt="靖品一二区新建入住品质方案中的客厅空间实景" loading="lazy" width="640" height="360">
+        <div class="solution-body">
+          <h3>新建入住品质方案</h3>
+          <p>针对首次入住家庭，提供空间验收、材料复核与基础设备调试，靖品一二区团队全程陪同，减少后期返工。</p>
+          <span class="meta">周期：7–15 个工作日</span>
+        </div>
+      </article>
+      <article class="solution reveal">
+        <img src="https://picsum.photos/seed/jpyq2/640/360" alt="靖品一二区日常维护服务人员在公共区域进行设备检修" loading="lazy" width="640" height="360">
+        <div class="solution-body">
+          <h3>日常维护托管方案</h3>
+          <p>按季度进行巡检与保养，覆盖水电、门窗、公共照明等节点，靖品一二区服务系统自动生成维保记录。</p>
+          <span class="meta">周期：按季度循环</span>
+        </div>
+      </article>
+      <article class="solution reveal">
+        <img src="https://picsum.photos/seed/jpyq3/640/360" alt="靖品一二区品质升级方案中的厨房收纳改造细节" loading="lazy" width="640" height="360">
+        <div class="solution-body">
+          <h3>品质升级改造方案</h3>
+          <p>面向居住五年以上的家庭，提供收纳、照明、隔音与水路升级建议，靖品一二区以最小施工干扰换取体验提升。</p>
+          <span class="meta">周期：10–25 个工作日</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="news" class="container" aria-labelledby="news-title">
+    <div class="section-head reveal">
+      <span class="eyebrow">社区资讯</span>
+      <h2 id="news-title">靖品一二区资讯动态与社区观察</h2>
+      <p>
+        这里汇集靖品一二区近期的服务进展、社区活动记录与用户关心的实用信息。你可以按主题筛选，
+        也可以直接搜索关键词，快速定位需要阅读的内容。
+      </p>
+    </div>
+
+    <div class="tools reveal">
+      <div class="toolbar-left">
+        <div class="search-box">
+          <label for="newsSearch" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);">搜索靖品一二区资讯</label>
+          <input id="newsSearch" type="search" placeholder="搜索资讯，如“巡检”“收纳”" autocomplete="off">
+        </div>
+        <button class="chip active" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="service" type="button">服务进展</button>
+        <button class="chip" data-filter="activity" type="button">社区活动</button>
+        <button class="chip" data-filter="guide" type="button">实用指南</button>
+      </div>
+      <span class="filter-status" id="filterStatus" aria-live="polite">共 6 条资讯</span>
+    </div>
+
+    <div class="news-list" id="newsList">
+      <article class="news-item reveal" data-cat="service" data-title="靖品一二区开展冬季公共设施集中巡检">
+        <img src="https://picsum.photos/seed/jpyq4/480/300" alt="靖品一二区冬季公共设施巡检现场，工作人员检查管道" loading="lazy" width="480" height="300">
+        <div>
+          <div class="news-meta"><span class="badge">服务进展</span><time datetime="2026-11-28">2026-11-28</time></div>
+          <h3><a href="#news">靖品一二区开展冬季公共设施集中巡检</a></h3>
+          <p>本次巡检覆盖给排水、供暖与照明三类设施，靖品一二区共派出手工与工程人员 26 名，按楼栋分区推进，预计三日内完成首轮排查并公示结果。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" type="button"><span class="icon">👍</span>点赞 <span class="count">42</span></button>
+            <button class="mini-btn save-btn" type="button"><span class="icon">☆</span><span class="label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-item reveal" data-cat="activity" data-title="邻里便民服务日走进靖品一二区社区广场">
+        <img src="https://picsum.photos/seed/jpyq5/480/300" alt="靖品一二区社区广场便民服务日活动现场，居民排队咨询" loading="lazy" width="480" height="300">
+        <div>
+          <div class="news-meta"><span class="badge">社区活动</span><time datetime="2026-11-20">2026-11-20</time></div>
+          <h3><a href="#news">邻里便民服务日走进靖品一二区社区广场</a></h3>
+          <p>活动设置家电检修、旧物置换与亲子手工三个区域，靖品一二区邀请合作服务商现场答疑，共接待居民 180 余人次，回收旧家电 37 件。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" type="button"><span class="icon">👍</span>点赞 <span class="count">58</span></button>
+            <button class="mini-btn save-btn" type="button"><span class="icon">☆</span><span class="label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-item reveal" data-cat="guide" data-title="靖品一二区整理：冬季收纳改造的三个优先顺序">
+        <img src="https://picsum.photos/seed/jpyq6/480/300" alt="靖品一二区整理的冬季收纳改造示例，玄关储物柜分格" loading="lazy" width="480" height="300">
+        <div>
+          <div class="news-meta"><span class="badge">实用指南</span><time datetime="2026-11-12">2026-11-12</time></div>
+          <h3><a href="#news">靖品一二区整理：冬季收纳改造的三个优先顺序</a></h3>
+          <p>冬季衣物与取暖设备集中存放容易造成空间拥挤。靖品一二区建议按“高频取用、季节封存、临时中转”的顺序重新划分区域，改造投入可减少约三成。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" type="button"><span class="icon">👍</span>点赞 <span class="count">36</span></button>
+            <button class="mini-btn save-btn" type="button"><span class="icon">☆</span><span class="label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-item reveal" data-cat="service" data-title="靖品一二区服务工单响应时限再次优化">
+        <img src="https://picsum.photos/seed/jpyq7/480/300" alt="靖品一二区客服人员在服务台处理居民工单" loading="lazy" width="480" height="300">
+        <div>
+          <div class="news-meta"><span class="badge">服务进展</span><time datetime="2026-11-05">2026-11-05</time></div>
+          <h3><a href="#news">靖品一二区服务工单响应时限再次优化</a></h3>
+          <p>新版流程将普通报修的平均响应时间压缩至 6 小时以内，紧急事项实行首接负责制。靖品一二区同步上线进度查询，用户可随时查看处理节点。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" type="button"><span class="icon">👍</span>点赞 <span class="count">64</span></button>
+            <button class="mini-btn save-btn" type="button"><span class="icon">☆</span><span class="label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-item reveal" data-cat="activity" data-title="靖品一二区亲子绿植认养计划启动第三期">
+        <img src="https://picsum.photos/seed/jpyq8/480/300" alt="靖品一二区社区花园里家长与孩子一起认养绿植" loading="lazy" width="480" height="300">
+        <div>
+          <div class="news-meta"><span class="badge">社区活动</span><time datetime="2026-10-26">2026-10-26</time></div>
+          <h3><a href="#news">靖品一二区亲子绿植认养计划启动第三期</a></h3>
+          <p>本期开放 60 个认养名额，每个家庭负责一平方米花坛的日常养护。靖品一二区提供工具与养护手册，并安排园林老师每月现场指导一次。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" type="button"><span class="icon">👍</span>点赞 <span class="count">47</span></button>
+            <button class="mini-btn save-btn" type="button"><span class="icon">☆</span><span class="label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+
+      <article class="news-item reveal" data-cat="guide" data-title="靖品一二区解读：验收记录为什么要逐项留存">
+        <img src="https://picsum.photos/seed/jpyq9/480/300" alt="靖品一二区验收记录手册与现场核对照片资料" loading="lazy" width="480" height="300">
+        <div>
+          <div class="news-meta"><span class="badge">实用指南</span><time datetime="2026-10-15">2026-10-15</time></div>
+          <h3><a href="#news">靖品一二区解读：验收记录为什么要逐项留存</a></h3>
+          <p>验收记录不仅是交付凭证，也是后期维保的判据。靖品一二区建议业主在交付时核对水路、电路与门窗三类记录，避免后续责任界定出现空档。</p>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" type="button"><span class="icon">👍</span>点赞 <span class="count">31</span></button>
+            <button class="mini-btn save-btn" type="button"><span class="icon">☆</span><span class="label">收藏</span></button>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p class="filter-status" id="noResult" hidden>没有匹配的资讯，请尝试其他关键词或切换分类。</p>
+  </section>
+
+  <section class="container" aria-labelledby="story-title">
+    <div class="section-head reveal">
+      <span class="eyebrow">用户故事</span>
+      <h2 id="story-title">来自靖品一二区服务现场的记录</h2>
+      <p>
+        真实的服务现场往往比宣传语更有说服力。以下三段记录来自靖品一二区的日常工单，展示我们在细节处理上的判断方式。
+      </p>
+    </div>
+    <div class="card-grid">
+      <article class="card reveal">
+        <span class="tag">水路排查</span>
+        <h3>一次渗水的溯源过程</h3>
+        <p>
+          用户反馈墙面潮湿，常规检查未见明显漏水点。靖品一二区团队采用分段测压与湿度比对，
+          最终定位到暗装接口的密封老化，避免了大面积拆改。整个过程用时两个半天，并补做了防潮层。
+        </p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">照明调整</span>
+        <h3>让走廊亮得更舒服</h3>
+        <p>
+          老旧走廊灯具统一偏冷偏亮，夜间体验不佳。靖品一二区在保留线路的前提下更换色温与遮光罩，
+          同时加装感应控制，走廊电费下降约两成，用户反馈“晚上回家不再刺眼”。
+        </p>
+      </article>
+      <article class="card reveal">
+        <span class="tag">隔音改善</span>
+        <h3>把窗外噪声挡在门外</h3>
+        <p>
+          临街住户长期受夜间车流影响。靖品一二区先做声源与频段测量，再针对窗缝与五金件做密封升级，
+          避免盲目更换整套窗框。改造后夜间室内噪声明显下降，投入仅为整窗更换的三分之一。
+        </p>
+      </article>
+    </div>
+  </section>
+
+  <section id="faq" class="container" aria-labelledby="faq-title">
+    <div class="section-head reveal">
+      <span class="eyebrow">常见问题</span>
+      <h2 id="faq-title">关于靖品一二区的常见疑问</h2>
+      <p>汇总了用户咨询频率较高的几个问题，涉及服务流程、收费标准与售后保障。</p>
+    </div>
+    <div class="faq reveal">
+      <details>
+        <summary>靖品一二区的服务如何预约？需要准备哪些信息？</summary>
+        <p>可以通过官网在线留言或服务热线预约。建议提供房屋基本情况、问题描述与可上门时间，靖品一二区会在一个工作日内回电确认具体安排。</p>
+      </details>
+      <details>
+        <summary>靖品一二区收费标准是否透明？</summary>
+        <p>靖品一二区实行项目清单式报价，材料、人工与辅材分别列明。涉及拆改或临时增加的项目，需经用户书面确认后方可实施，避免事后争议。</p>
+      </details>
+      <details>
+        <summary>服务完成后出现问题如何处理？</summary>
+        <p>靖品一二区为常规施工项目提供不少于 12 个月的保固期。保固期内同一位置再次出现同类问题，由原服务团队免费复查并修复。</p>
+      </details>
+      <details>
+        <summary>靖品一二区是否承接小规模的单项维修？</summary>
+        <p>可以承接。靖品一二区设置了单项服务通道，适用于灯具更换、五金调试、局部补漆等轻量需求，按项计价，不设最低消费门槛。</p>
+      </details>
+      <details>
+        <summary>社区活动信息在哪里查看最及时？</summary>
+        <p>靖品一二区会在社区公告栏与官网资讯栏目同步发布活动预告，通常提前一周公布时间、地点与报名方式。</p>
+      </details>
+    </div>
+  </section>
+
+  <section id="contact" class="container" aria-labelledby="contact-title">
+    <div class="cta reveal">
+      <div>
+        <h2 id="contact-title">联系靖品一二区，获取适合你的品质方案</h2>
+        <p>
+          无论是一次单项维修，还是整体的品质升级规划，靖品一二区都愿意先听你的使用感受，再给出建议。
+          留下你的联系方式与需求，我们会尽快与你确认细节。
+        </p>
+        <p class="form-note">服务时间：周一至周日 08:30–20:30；紧急事项可优先电话联系。</p>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div>
+          <label for="cname">称呼</label>
+          <input id="cname" name="cname" type="text" placeholder="如：王女士" required>
+        </div>
+        <div>
+          <label for="cphone">联系电话</label>
+          <input id="cphone" name="cphone" type="tel" placeholder="用于回电确认" required>
+        </div>
+        <div class="full">
+          <label for="cmsg">需求描述</label>
+          <textarea id="cmsg" name="cmsg" rows="3" placeholder="简单描述房屋情况与希望解决的问题"></textarea>
+        </div>
+        <div class="full">
+          <button class="btn btn-primary" type="submit">提交咨询</button>
+        </div>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <h3>靖品一二区</h3>
+        <p>以标准守护日常，以服务陪伴长期。靖品一二区专注于居住品质提升与社区服务，持续优化每一个可感知的细节。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#solutions">产品体系</a></li>
+          <li><a href="#news">社区资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务内容</h3>
+        <ul>
+          <li><a href="#solutions">新建入住品质方案</a></li>
+          <li><a href="#solutions">日常维护托管方案</a></li>
+          <li><a href="#solutions">品质升级改造方案</a></li>
+          <li><a href="#contact">单项维修通道</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系靖品一二区</h3>
+        <ul>
+          <li><a href="tel:4000000000">服务热线：400-000-0000</a></li>
+          <li><a href="mailto:service@jingpin-yierqu.com">service@jingpin-yierqu.com</a></li>
+          <li><a href="#contact">在线留言</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 靖品一二区 版权所有</span>
+      <span>品质生活 · 社区服务 · 长期陪伴</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function () {
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function () {
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function (e) {
+    if (e.target.tagName === 'A' && window.innerWidth <= 860) {
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function (a) {
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  function updateActive() {
+    var pos = window.scrollY + 140;
+    var current = sections[0];
+    sections.forEach(function (s) { if (s.offsetTop <= pos) { current = s; } });
+    navLinks.forEach(function (a) {
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current.id);
+    });
+  }
+  window.addEventListener('scroll', updateActive, { passive: true });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg) {
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function () {
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, { passive: true });
+  toTop.addEventListener('click', function () {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 点赞与收藏 */
+  document.getElementById('newsList').addEventListener('click', function (e) {
+    var likeBtn = e.target.closest('.like-btn');
+    if (likeBtn) {
+      var count = likeBtn.querySelector('.count');
+      var liked = likeBtn.classList.toggle('liked');
+      var n = parseInt(count.textContent, 10);
+      count.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞这条靖品一二区资讯' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.save-btn');
+    if (saveBtn) {
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.querySelector('.label').textContent = saved ? '已收藏' : '收藏';
+      saveBtn.querySelector('.icon').textContent = saved ? '★' : '☆';
+      showToast(saved ? '已收藏，可在个人中心查看' : '已取消收藏');
+    }
+  });
+
+  /* 搜索与标签筛选 */
+  var searchInput = document.getElementById('newsSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.news-item'));
+  var filterStatus = document.getElementById('filterStatus');
+  var noResult = document.getElementById('noResult');
+  var activeFilter = 'all';
+
+  function applyFilter() {
+    var kw = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    items.forEach(function (item) {
+      var matchCat = (activeFilter === 'all') || (item.dataset.cat === activeFilter);
+      var text = (item.dataset.title + ' ' + item.textContent).toLowerCase();
+      var matchKw = !kw || text.indexOf(kw) > -1;
+      var visible = matchCat && matchKw;
+      item.style.display = visible ? '' : 'none';
+      if (visible) { shown++; }
+    });
+    filterStatus.textContent = '共 ' + shown + ' 条资讯';
+    noResult.hidden = shown !== 0;
+  }
+  chips.forEach(function (chip) {
+    chip.addEventListener('click', function () {
+      chips.forEach(function (c) { c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  searchInput.addEventListener('input', function () {
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 150);
+  });
+
+  /* 咨询表单 */
+  var form = document.getElementById('contactForm');
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var name = document.getElementById('cname').value.trim();
+    var phone = document.getElementById('cphone').value.trim();
+    if (!name || !phone) {
+      showToast('请先填写称呼与联系电话');
+      return;
+    }
+    showToast('提交成功，靖品一二区将尽快与您联系');
+    form.reset();
+  });
+
+  /* 滚动显现 */
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('in'); });
+  }
+})();
+</script>
+</body>
+</html>
