@@ -1,0 +1,1032 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>母爱儿欢_亲子成长陪伴品牌_母爱儿欢家庭生活方式</title>
+<meta name="description" content="母爱儿欢是专注亲子成长与家庭陪伴的生活方式品牌，记录母亲与孩子相互成就的温暖日常，提供亲子活动、成长课程、社区共育与家庭好物，让每一段陪伴都被温柔看见。">
+<meta name="keywords" content="母爱儿欢,亲子成长,家庭陪伴,亲子活动,妈妈社群,成长课程">
+<meta name="author" content="母爱儿欢">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.muaierhuan.com/">
+<meta property="og:title" content="母爱儿欢_亲子成长陪伴品牌_母爱儿欢家庭生活方式">
+<meta property="og:description" content="母爱儿欢，记录母亲与孩子相互成就的温暖日常，提供亲子活动、成长课程与家庭好物。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#2f6f6b;
+  --brand-deep:#1e4d4a;
+  --brand-soft:#e3f0ee;
+  --accent:#e08a5f;
+  --accent-soft:#fbe9df;
+  --ink:#1f2a2a;
+  --ink-2:#47605e;
+  --line:#d7e3e1;
+  --bg:#f6faf9;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(31,74,71,.10);
+  --radius:18px;
+  --maxw:1140px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-deep);text-decoration:none;}
+a:hover{color:var(--accent);}
+h1,h2,h3,h4{line-height:1.35;margin:0 0 .6em;color:var(--ink);}
+h1{font-size:clamp(1.7rem,4.2vw,2.7rem);letter-spacing:.5px;}
+h2{font-size:clamp(1.4rem,3vw,2rem);}
+h3{font-size:clamp(1.1rem,2.2vw,1.3rem);}
+p{margin:0 0 1em;}
+ul{padding-left:1.15em;}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.15rem;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:999;}
+
+/* 顶部信息条 */
+.topbar{background:var(--brand-deep);color:#cfe6e3;font-size:.82rem;}
+.topbar .wrap{display:flex;justify-content:space-between;gap:1rem;padding:.45rem 1.15rem;flex-wrap:wrap;}
+.topbar span{opacity:.92;}
+
+/* 导航 */
+header.site-head{position:sticky;top:0;z-index:80;background:rgba(246,250,249,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;color:var(--brand-deep);letter-spacing:1px;}
+.logo .mark{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,var(--brand),#57a49c);display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;}
+.nav-links{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav-links a{display:block;padding:.45rem .7rem;border-radius:10px;font-size:.94rem;color:var(--ink-2);font-weight:600;transition:.2s;}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep);outline:none;}
+.nav-tools{display:flex;align-items:center;gap:.5rem;}
+.search-mini{display:flex;align-items:center;background:#fff;border:1px solid var(--line);border-radius:999px;padding:.2rem .3rem .2rem .8rem;}
+.search-mini input{border:0;outline:none;background:transparent;width:9rem;font-size:.88rem;color:var(--ink);}
+.search-mini button{border:0;background:var(--brand);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:.82rem;cursor:pointer;}
+.search-mini button:hover{background:var(--brand-deep);}
+.burger{display:none;border:1px solid var(--line);background:#fff;border-radius:10px;width:42px;height:40px;cursor:pointer;flex-direction:column;justify-content:center;align-items:center;gap:5px;}
+.burger span{display:block;width:20px;height:2px;background:var(--brand-deep);border-radius:2px;transition:.25s;}
+.burger.open span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+.burger.open span:nth-child(2){opacity:0;}
+.burger.open span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+.mobile-panel{display:none;border-top:1px solid var(--line);background:#fff;}
+.mobile-panel.show{display:block;}
+.mobile-panel ul{list-style:none;margin:0;padding:.5rem 0;}
+.mobile-panel a{display:block;padding:.7rem 1.15rem;font-weight:600;color:var(--ink-2);border-bottom:1px solid #eef4f3;}
+
+/* 主视觉 */
+.hero{background:linear-gradient(160deg,#e8f3f1 0%,#f6faf9 55%,#fbe9df 100%);padding:3rem 0 3.4rem;overflow:hidden;}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center;}
+.hero h1{margin-bottom:.5rem;}
+.hero h1 em{font-style:normal;color:var(--brand);}
+.hero .lead{font-size:1.02rem;color:var(--ink-2);max-width:34rem;}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0 1.4rem;padding:0;list-style:none;}
+.hero-tags li{background:#fff;border:1px solid var(--line);color:var(--brand-deep);border-radius:999px;padding:.28rem .85rem;font-size:.83rem;font-weight:600;}
+.hero-cta{display:flex;gap:.7rem;flex-wrap:wrap;}
+.btn{display:inline-flex;align-items:center;gap:.4rem;border-radius:999px;padding:.65rem 1.4rem;font-weight:700;font-size:.94rem;border:1.5px solid transparent;cursor:pointer;transition:.2s;}
+.btn-primary{background:var(--brand);color:#fff;}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-1px);}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);}
+.hero-figure{position:relative;}
+.hero-figure img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%;}
+.hero-note{position:absolute;left:-.6rem;bottom:-1rem;background:#fff;border-radius:14px;box-shadow:var(--shadow);padding:.7rem .95rem;font-size:.82rem;color:var(--ink-2);max-width:15rem;}
+.hero-note strong{color:var(--brand-deep);display:block;font-size:.92rem;}
+
+/* 通用板块 */
+section{padding:3.2rem 0;}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+.sec-head{max-width:44rem;margin-bottom:2rem;}
+.sec-head .kicker{display:inline-block;font-size:.78rem;letter-spacing:2px;color:var(--accent);font-weight:800;text-transform:uppercase;margin-bottom:.4rem;}
+.sec-head p{color:var(--ink-2);margin:0;}
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;transition:transform .25s,box-shadow .25s,border-color .25s;}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d6d2;}
+.card h3{margin-bottom:.4rem;}
+.card p{color:var(--ink-2);font-size:.94rem;margin-bottom:0;}
+.card .ico{width:44px;height:44px;border-radius:12px;background:var(--brand-soft);color:var(--brand-deep);display:grid;place-items:center;font-size:1.2rem;font-weight:800;margin-bottom:.9rem;}
+.card .tag{display:inline-block;font-size:.75rem;color:var(--accent);background:var(--accent-soft);border-radius:999px;padding:.15rem .65rem;font-weight:700;margin-bottom:.6rem;}
+
+/* 数字条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;background:var(--brand-deep);color:#e7f2f0;border-radius:22px;padding:1.8rem 1.4rem;}
+.stats .num{font-size:clamp(1.4rem,3vw,2rem);font-weight:800;color:#fff;line-height:1.2;}
+.stats .lab{font-size:.82rem;opacity:.85;}
+
+/* 图文区块 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;}
+.split ul{color:var(--ink-2);}
+.split li{margin-bottom:.45rem;}
+.check{list-style:none;padding:0;}
+.check li{position:relative;padding-left:1.5rem;}
+.check li::before{content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;}
+
+/* 活动卡片 */
+.event-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;}
+.event{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;}
+.event:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.event img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.event .body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.4rem;flex:1;}
+.event h3{font-size:1.05rem;margin:0;}
+.event p{font-size:.9rem;color:var(--ink-2);margin:0;}
+.event .meta{font-size:.78rem;color:var(--accent);font-weight:700;letter-spacing:.5px;}
+.event .foot{margin-top:auto;font-size:.82rem;color:var(--ink-2);display:flex;justify-content:space-between;align-items:center;}
+
+/* 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem;}
+.chip{border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;padding:.4rem 1rem;font-size:.86rem;font-weight:600;cursor:pointer;transition:.2s;}
+.chip:hover{border-color:var(--brand);color:var(--brand);}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand);}
+.empty{padding:1.4rem;text-align:center;color:var(--ink-2);background:#fff;border:1px dashed var(--line);border-radius:14px;display:none;}
+
+/* 课程 */
+.course{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;transition:border-color .2s,box-shadow .2s;}
+.course:hover{border-color:#b9d6d2;box-shadow:var(--shadow);}
+.course .badge{flex:0 0 auto;width:54px;height:54px;border-radius:14px;background:var(--accent-soft);color:var(--accent);display:grid;place-items:center;font-weight:800;font-size:.82rem;text-align:center;}
+.course h3{font-size:1rem;margin:0 0 .25rem;}
+.course p{font-size:.88rem;color:var(--ink-2);margin:0;}
+
+/* 好物 */
+.goods-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.good{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s;}
+.good:hover{transform:translateY(-4px);box-shadow:var(--shadow);}
+.good img{aspect-ratio:1/1;object-fit:cover;width:100%;}
+.good .body{padding:.85rem 1rem 1rem;display:flex;flex-direction:column;gap:.3rem;flex:1;}
+.good h3{font-size:.96rem;margin:0;}
+.good p{font-size:.82rem;color:var(--ink-2);margin:0;}
+.good .price{color:var(--accent);font-weight:800;font-size:.94rem;margin-top:auto;}
+.good .actions{display:flex;gap:.45rem;margin-top:.55rem;}
+.mini-btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:.28rem .6rem;font-size:.78rem;cursor:pointer;color:var(--ink-2);transition:.2s;}
+.mini-btn:hover{border-color:var(--brand);color:var(--brand);}
+.mini-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* 问答 */
+.faq{max-width:52rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.7rem;overflow:hidden;}
+.faq-q{width:100%;display:flex;justify-content:space-between;align-items:center;gap:1rem;background:none;border:0;padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);text-align:left;cursor:pointer;}
+.faq-q:hover{color:var(--brand);}
+.faq-q .arw{transition:transform .25s;color:var(--brand);font-weight:800;}
+.faq-item.open .faq-q .arw{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.92rem;}
+.faq-a div{padding:0 1.15rem 1.1rem;}
+
+/* 评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.comment-box textarea{width:100%;min-height:88px;border:1px solid var(--line);border-radius:12px;padding:.7rem .85rem;font-family:inherit;font-size:.92rem;resize:vertical;outline:none;}
+.comment-box textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(47,111,107,.12);}
+.comment-row{display:flex;justify-content:space-between;align-items:center;gap:.6rem;margin-top:.6rem;flex-wrap:wrap;}
+.comment-list{list-style:none;padding:0;margin:1.1rem 0 0;}
+.comment-list li{border-top:1px solid #eef4f3;padding:.8rem 0;font-size:.9rem;color:var(--ink-2);}
+.comment-list li strong{color:var(--ink);margin-right:.4rem;}
+
+/* 订阅 CTA */
+.cta{background:linear-gradient(125deg,var(--brand-deep),#2f6f6b 60%,#4d9a92);color:#eaf5f3;border-radius:26px;padding:2.6rem 1.8rem;text-align:center;}
+.cta h2{color:#fff;}
+.cta p{max-width:38rem;margin:0 auto 1.4rem;color:#d6ebe7;}
+.sub-form{display:flex;gap:.5rem;justify-content:center;flex-wrap:wrap;max-width:32rem;margin:0 auto;}
+.sub-form input{flex:1 1 15rem;min-width:0;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.12);color:#fff;border-radius:999px;padding:.7rem 1.1rem;font-size:.92rem;outline:none;}
+.sub-form input::placeholder{color:#cfe6e3;}
+.sub-form input:focus{border-color:#fff;background:rgba(255,255,255,.2);}
+.sub-form button{border:0;background:var(--accent);color:#fff;font-weight:800;border-radius:999px;padding:.7rem 1.5rem;font-size:.92rem;cursor:pointer;}
+.sub-form button:hover{background:#cf7748;}
+.form-msg{font-size:.85rem;margin-top:.7rem;min-height:1.2em;color:#ffe9dd;}
+
+/* 页脚 */
+footer.site-foot{background:#16302e;color:#a9c6c2;padding:2.8rem 0 1.6rem;font-size:.88rem;}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+footer.site-foot h4{color:#eaf5f3;font-size:.95rem;margin-bottom:.7rem;}
+footer.site-foot ul{list-style:none;padding:0;margin:0;}
+footer.site-foot li{margin-bottom:.42rem;}
+footer.site-foot a{color:#a9c6c2;}
+footer.site-foot a:hover{color:#fff;}
+.foot-logo{color:#fff;font-weight:800;font-size:1.15rem;margin-bottom:.5rem;letter-spacing:1px;}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#82a5a1;}
+
+/* 浮动按钮 */
+.float-stack{position:fixed;right:1rem;bottom:1.2rem;display:flex;flex-direction:column;gap:.55rem;z-index:90;}
+.fab{width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;box-shadow:var(--shadow);font-size:1rem;display:grid;place-items:center;transition:.2s;}
+.fab:hover{background:var(--brand);color:#fff;border-color:var(--brand);}
+#toTop{opacity:0;pointer-events:none;transition:.25s;}
+#toTop.show{opacity:1;pointer-events:auto;}
+
+/* Toast */
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);background:var(--ink);color:#fff;padding:.6rem 1.15rem;border-radius:999px;font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:200;box-shadow:var(--shadow);}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(15,38,36,.55);display:none;align-items:center;justify-content:center;padding:1rem;z-index:150;}
+.modal-mask.show{display:flex;}
+.modal{background:#fff;border-radius:20px;max-width:34rem;width:100%;padding:1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.25);max-height:85vh;overflow:auto;}
+.modal h3{margin-bottom:.5rem;}
+.modal p{color:var(--ink-2);font-size:.92rem;}
+.modal .close{float:right;border:0;background:var(--brand-soft);color:var(--brand-deep);width:32px;height:32px;border-radius:50%;cursor:pointer;font-size:1rem;}
+.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:.6rem .8rem;font-family:inherit;font-size:.9rem;margin-bottom:.6rem;outline:none;}
+.modal input:focus,.modal textarea:focus{border-color:var(--brand);}
+
+/* 高亮搜索 */
+.hit{outline:2px solid var(--accent);outline-offset:3px;border-radius:clamp(8px,2vw,calc(var(--radius) - 4px));}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;}
+  .hero-figure{order:-1;}
+  .grid-3,.event-grid{grid-template-columns:repeat(2,1fr);}
+  .goods-grid{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+  .foot-grid{grid-template-columns:1fr 1fr;}
+  .split{grid-template-columns:1fr;gap:1.4rem;}
+  .split .fig{order:-1;}
+}
+@media (max-width:768px){
+  .nav-links{display:none;}
+  .burger{display:flex;}
+  .search-mini input{width:6.5rem;}
+  .grid-3,.grid-2,.event-grid{grid-template-columns:1fr;}
+  .stats{grid-template-columns:repeat(2,1fr);padding:1.4rem 1rem;}
+  section{padding:2.4rem 0;}
+  .hero{padding:2rem 0 2.6rem;}
+  .hero-note{position:static;margin-top:.8rem;max-width:none;}
+  .topbar .wrap{font-size:.76rem;}
+  .foot-grid{grid-template-columns:1fr;}
+  .cta{padding:2rem 1.1rem;border-radius:20px;}
+}
+@media (max-width:480px){
+  .goods-grid{grid-template-columns:1fr;}
+  .hero-cta .btn{width:100%;justify-content:center;}
+  .search-mini{display:none;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>母爱儿欢 · 让每一段陪伴都被温柔看见</span>
+    <span>2026 亲子成长季 · 全国 26 城共育计划持续招募</span>
+  </div>
+</div>
+
+<header class="site-head">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="母爱儿欢首页">
+      <span class="mark" aria-hidden="true">母</span>母爱儿欢
+    </a>
+    <nav aria-label="主导航">
+      <ul class="nav-links">
+        <li><a href="#about">品牌理念</a></li>
+        <li><a href="#events">亲子活动</a></li>
+        <li><a href="#courses">成长课程</a></li>
+        <li><a href="#life">家庭好物</a></li>
+        <li><a href="#stories">陪伴故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-tools">
+      <form class="search-mini" role="search" onsubmit="return false;">
+        <label for="searchInput" class="skip">站内搜索</label>
+        <input id="searchInput" type="search" placeholder="搜索活动或课程" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mobilePanel">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <div class="mobile-panel" id="mobilePanel">
+    <ul>
+      <li><a href="#about">品牌理念</a></li>
+      <li><a href="#events">亲子活动</a></li>
+      <li><a href="#courses">成长课程</a></li>
+      <li><a href="#life">家庭好物</a></li>
+      <li><a href="#stories">陪伴故事</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- 主视觉 -->
+<section class="hero" id="top">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>母爱儿欢：母亲与孩子<em>相互成就</em>的温暖日常</h1>
+      <p class="lead">母爱儿欢是一个关注亲子成长与家庭陪伴的生活方式品牌。我们相信，母亲的从容与孩子的欢愉可以同时发生——从一场周末亲子活动，到一门陪伴式成长课程，母爱儿欢把细碎的日常，编织成值得反复回望的童年。</p>
+      <ul class="hero-tags">
+        <li>亲子共育</li>
+        <li>妈妈成长社群</li>
+        <li>自然探索</li>
+        <li>家庭好物</li>
+      </ul>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#events">看看本周活动</a>
+        <a class="btn btn-ghost" href="#about">了解品牌理念</a>
+      </div>
+    </div>
+    <figure class="hero-figure" style="margin:0;">
+      <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=900&q=70" alt="母亲牵着孩子的手在草地上散步，呈现母爱儿欢倡导的亲子陪伴日常" width="900" height="720" loading="eager">
+      <figcaption class="hero-note">
+        <strong>今日陪伴小提示</strong>
+        放下手机十分钟，蹲下来听孩子讲完一件小事，母爱儿欢称之为「完整的十分钟」。
+      </figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- 品牌理念 -->
+<section id="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Brand Philosophy</span>
+      <h2>母爱儿欢相信，好的亲子关系是双向生长</h2>
+      <p>我们不把育儿描绘成一场单方面的付出。母爱儿欢倡导的「欢」，既是孩子眼里的光，也是母亲重新找到自己的那份欢喜。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <div class="ico" aria-hidden="true">共</div>
+        <h3>共育而非单向养育</h3>
+        <p>母爱儿欢的每一场亲子活动都设置「妈妈时段」与「孩子时段」，让双方都有被看见的空间，而不是把所有目光都集中在孩子身上。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">慢</div>
+        <h3>慢一点也没关系</h3>
+        <p>成长课程不追求打卡式进步，母爱儿欢更在意孩子是否保持了好奇心。我们为每个家庭留出可以反复回看的节奏，而不是被时间表推着走。</p>
+      </article>
+      <article class="card">
+        <div class="ico" aria-hidden="true">真</div>
+        <h3>真实可落地的陪伴</h3>
+        <p>从厨房到公园，从睡前故事到周末露营，母爱儿欢把陪伴拆解成可以在普通家庭实现的细节，让理念真正落在生活里。</p>
+      </article>
+    </div>
+    <div class="stats" style="margin-top:1.8rem;">
+      <div><div class="num">26</div><div class="lab">覆盖城市共育站点</div></div>
+      <div><div class="num">8.6万+</div><div class="lab">参与过亲子活动的家庭</div></div>
+      <div><div class="num">1400+</div><div class="lab">累计陪伴成长课程场次</div></div>
+      <div><div class="num">96.2%</div><div class="lab">家长愿意再次同行</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 亲子活动 -->
+<section class="alt" id="events">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Family Events</span>
+      <h2>母爱儿欢亲子活动：把周末交给彼此</h2>
+      <p>每周更新，按主题筛选你想要的陪伴方式。以下活动均为母爱儿欢与合作社区、自然教育基地共同策划。</p>
+    </div>
+    <div class="filters" role="group" aria-label="活动主题筛选">
+      <button class="chip active" data-filter="all">全部活动</button>
+      <button class="chip" data-filter="nature">自然探索</button>
+      <button class="chip" data-filter="craft">手作共创</button>
+      <button class="chip" data-filter="reading">亲子共读</button>
+      <button class="chip" data-filter="sport">轻运动</button>
+    </div>
+    <div class="event-grid" id="eventGrid">
+      <article class="event" data-cat="nature" data-search="自然 森林 徒步 亲子">
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=720&q=70" alt="母爱儿欢森林自然探索活动中的林间小径" width="720" height="450" loading="lazy">
+        <div class="body">
+          <span class="meta">自然探索 · 12月13日</span>
+          <h3>森林小手账：和妈妈一起认树叶</h3>
+          <p>带孩子辨认六种常见树种的叶形，用拓印做一页自然手账。母爱儿欢导师全程引导，适合 4–8 岁。</p>
+          <div class="foot"><span>城市植物园</span><span>限额 24 组</span></div>
+        </div>
+      </article>
+      <article class="event" data-cat="craft" data-search="手作 陶艺 共创 亲子">
+        <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=720&q=70" alt="母爱儿欢手作共创活动中母亲和孩子一起做陶艺" width="720" height="450" loading="lazy">
+        <div class="body">
+          <span class="meta">手作共创 · 12月14日</span>
+          <h3>一只歪歪扭扭的杯子</h3>
+          <p>不追求成品完美，母爱儿欢更想记录孩子捏陶时那句「妈妈你帮我扶着」。烧制完成后可带回。</p>
+          <div class="foot"><span>城市手作工坊</span><span>限额 16 组</span></div>
+        </div>
+      </article>
+      <article class="event" data-cat="reading" data-search="共读 绘本 故事 亲子">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=720&q=70" alt="母爱儿欢亲子共读活动现场，母亲为孩子朗读绘本" width="720" height="450" loading="lazy">
+        <div class="body">
+          <span class="meta">亲子共读 · 12月20日</span>
+          <h3>睡前故事交换会</h3>
+          <p>每个家庭带来一本最爱的绘本，互换讲述。母爱儿欢会记录下孩子选书的理由，做成小卡片。</p>
+          <div class="foot"><span>社区共育空间</span><span>限额 30 组</span></div>
+        </div>
+      </article>
+      <article class="event" data-cat="sport" data-search="运动 骑行 亲子 户外">
+        <img src="https://images.unsplash.com/photo-1502744688674-c619d1586c9e?auto=format&fit=crop&w=720&q=70" alt="母爱儿欢轻运动活动中家长与孩子一起骑行" width="720" height="450" loading="lazy">
+        <div class="body">
+          <span class="meta">轻运动 · 12月21日</span>
+          <h3>慢骑一小时：河畔亲子骑行</h3>
+          <p>全程 6 公里，配安全护具与领骑。母爱儿欢鼓励孩子自己控制节奏，家长只在身后三步之内。</p>
+          <div class="foot"><span>滨河绿道</span><span>限额 20 组</span></div>
+        </div>
+      </article>
+      <article class="event" data-cat="nature" data-search="自然 种植 阳台 亲子">
+        <img src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?auto=format&fit=crop&w=720&q=70" alt="母爱儿欢阳台种植活动中孩子给幼苗浇水" width="720" height="450" loading="lazy">
+        <div class="body">
+          <span class="meta">自然探索 · 12月27日</span>
+          <h3>阳台小农场：从一颗种子开始</h3>
+          <p>教家庭用有限空间种出可食用香草，母爱儿欢提供种子包与观察记录表，回家继续照顾。</p>
+          <div class="foot"><span>社区共育空间</span><span>限额 28 组</span></div>
+        </div>
+      </article>
+      <article class="event" data-cat="craft" data-search="手作 木工 共创 亲子">
+        <img src="https://images.unsplash.com/photo-1503457574462-bd27054394c1?auto=format&fit=crop&w=720&q=70" alt="母爱儿欢木工手作活动中孩子与家长共同打磨木片" width="720" height="450" loading="lazy">
+        <div class="body">
+          <span class="meta">手作共创 · 2027年1月3日</span>
+          <h3>做一把自己的小木勺</h3>
+          <p>从打磨到上油，孩子在安全工具下完成。母爱儿欢提醒：慢工出细活，允许磨得不够直。</p>
+          <div class="foot"><span>木艺体验馆</span><span>限额 14 组</span></div>
+        </div>
+      </article>
+    </div>
+    <p class="empty" id="eventEmpty">没有找到匹配的活动，换个关键词试试，或直接联系母爱儿欢顾问。</p>
+  </div>
+</section>
+
+<!-- 成长课程 -->
+<section id="courses">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Growth Courses</span>
+      <h2>母爱儿欢成长课程：给妈妈，也给孩子</h2>
+      <p>课程按季度开设，线上与线下结合。我们更关注家庭能否把方法带回家，而不是课堂上的一时热闹。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="course">
+        <div class="badge" aria-hidden="true">M01</div>
+        <div>
+          <h3>妈妈的十分钟情绪整理</h3>
+          <p>面向日常容易急躁的家长，用可随时开始的呼吸与记录练习，帮助在冲突前多争取十秒钟。共 6 次线上小课。</p>
+        </div>
+      </article>
+      <article class="course">
+        <div class="badge" aria-hidden="true">K02</div>
+        <div>
+          <h3>孩子的自主游戏力</h3>
+          <p>让孩子在没有标准答案的游戏里练习决策。母爱儿欢提供家庭游戏包，家长学会少说、多看、等一等。</p>
+        </div>
+      </article>
+      <article class="course">
+        <div class="badge" aria-hidden="true">R03</div>
+        <div>
+          <h3>共读到共话：绘本里的对话课</h3>
+          <p>从翻页节奏到提问方式，把一本薄薄的绘本读出深度。课后附母爱儿欢绘本书单，分年龄段推荐。</p>
+        </div>
+      </article>
+      <article class="course">
+        <div class="badge" aria-hidden="true">S04</div>
+        <div>
+          <h3>家庭自然观察笔记</h3>
+          <p>以四季为线索，带孩子记录身边植物的变化。母爱儿欢鼓励把观察当作长期习惯，而非阶段性任务。</p>
+        </div>
+      </article>
+    </div>
+    <div class="split" style="margin-top:2.4rem;">
+      <div class="fig">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=70" alt="母爱儿欢成长课程现场，家长与孩子在桌面共同讨论" width="900" height="675" loading="lazy">
+      </div>
+      <div>
+        <h2>为什么母爱儿欢坚持小班共育</h2>
+        <p>每场课程控制在 12 组家庭以内，是为了让每个孩子都有开口的机会，也让妈妈们真正能聊上几句。母爱儿欢的导师会记录每个家庭的小变化，并在下一次课程开始前给出具体建议。</p>
+        <ul class="check">
+          <li>课前一对一了解家庭节奏，不套用统一模板</li>
+          <li>课后 7 天陪伴答疑，方法带走才算完成</li>
+          <li>允许家长旁听、允许孩子慢热，不催促</li>
+          <li>课程内容随季节与城市自然条件调整</li>
+        </ul>
+        <a class="btn btn-primary" href="#join" style="margin-top:.6rem;">咨询课程安排</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 家庭好物 -->
+<section class="alt" id="life">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Family Goods</span>
+      <h2>母爱儿欢家庭好物：为真实生活挑选</h2>
+      <p>不追求堆满房间，只挑那些用过之后还想推荐给朋友的东西。以下为母爱儿欢自营与联名系列。</p>
+    </div>
+    <div class="goods-grid">
+      <article class="good">
+        <img src="https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=600&q=70" alt="母爱儿欢亲子共读手册与绘本书单摆放在桌面" width="600" height="600" loading="lazy">
+        <div class="body">
+          <h3>共读手册与书单卡</h3>
+          <p>按年龄段编排，附提问示例。</p>
+          <div class="price">¥ 68</div>
+          <div class="actions">
+            <button class="mini-btn fav" aria-pressed="false">收藏</button>
+            <button class="mini-btn like" data-count="126">赞 126</button>
+          </div>
+        </div>
+      </article>
+      <article class="good">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=600&q=70" alt="母爱儿欢自然观察套装包含放大镜与记录本" width="600" height="600" loading="lazy">
+        <div class="body">
+          <h3>自然观察随身套装</h3>
+          <p>放大镜、记录本、叶形尺。</p>
+          <div class="price">¥ 129</div>
+          <div class="actions">
+            <button class="mini-btn fav" aria-pressed="false">收藏</button>
+            <button class="mini-btn like" data-count="208">赞 208</button>
+          </div>
+        </div>
+      </article>
+      <article class="good">
+        <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?auto=format&fit=crop&w=600&q=70" alt="母爱儿欢亲子手作材料包中的陶土与工具" width="600" height="600" loading="lazy">
+        <div class="body">
+          <h3>周末手作材料包</h3>
+          <p>四种主题，开箱即可开始。</p>
+          <div class="price">¥ 89</div>
+          <div class="actions">
+            <button class="mini-btn fav" aria-pressed="false">收藏</button>
+            <button class="mini-btn like" data-count="97">赞 97</button>
+          </div>
+        </div>
+      </article>
+      <article class="good">
+        <img src="https://images.unsplash.com/photo-1502744688674-c619d1586c9e?auto=format&fit=crop&w=600&q=70" alt="母爱儿欢户外陪伴套装中的水壶与护具" width="600" height="600" loading="lazy">
+        <div class="body">
+          <h3>户外陪伴轻装组</h3>
+          <p>轻量水壶、护具收纳袋。</p>
+          <div class="price">¥ 159</div>
+          <div class="actions">
+            <button class="mini-btn fav" aria-pressed="false">收藏</button>
+            <button class="mini-btn like" data-count="154">赞 154</button>
+          </div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 陪伴故事 -->
+<section id="stories">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Stories</span>
+      <h2>母爱儿欢陪伴故事：从一句迟到的晚安开始</h2>
+      <p>这些片段来自参与母爱儿欢活动的家庭，经本人同意后整理。我们保留那些不够完美的部分，因为真实本身就有力量。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <span class="tag">城市家庭</span>
+        <h3>把周三晚上留出来</h3>
+        <p>林女士和七岁的女儿约定，每周三晚上不安排任何课程。她们只是散步、买水果、聊学校里的小事。三个月后，女儿开始主动讲起自己的烦恼。林女士说，这比任何方法课都管用。</p>
+      </article>
+      <article class="card">
+        <span class="tag">二胎家庭</span>
+        <h3>哥哥的十分钟</h3>
+        <p>在母爱儿欢的共育活动里，周先生学会了每天给大儿子「专属十分钟」。不谈学习，只聊他愿意聊的。弟弟出生后第一次，哥哥说「爸爸今天只属于我」。</p>
+      </article>
+      <article class="card">
+        <span class="tag">自然观察</span>
+        <h3>一棵树的四季</h3>
+        <p>参与自然观察课程的一家人，在小区里认领了一棵桂花树。他们记录了它发芽、长叶、开花、落叶。孩子说，原来树也有心情。母爱儿欢把这本手账留在了共育空间。</p>
+      </article>
+      <article class="card">
+        <span class="tag">妈妈社群</span>
+        <h3>不再比较的妈妈们</h3>
+        <p>六位妈妈在母爱儿欢社群里约定，不晒排名、不晒奖状，只分享今天和孩子一起做的一件小事。半年后，群里最常出现的词变成了「今天挺开心的」。</p>
+      </article>
+      <article class="card">
+        <span class="tag">手作共创</span>
+        <h3>那只歪杯子的位置</h3>
+        <p>孩子捏的杯子歪得放不稳，妈妈却把它摆在书架最显眼的位置。她说，看到它就会想起那天孩子说「妈妈你帮我扶着」。后来他们又一起做了第二个。</p>
+      </article>
+      <article class="card">
+        <span class="tag">轻运动</span>
+        <h3>骑在身后的三步</h3>
+        <p>河畔骑行那天，父亲克制住帮忙的冲动，只在孩子身后三步。孩子摔了一次，自己扶起车继续骑。活动结束时他说，原来我可以。母爱儿欢记录下这句话。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- 问答 -->
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于母爱儿欢的常见问题</h2>
+      <p>如果你还在犹豫要不要带孩子来，这些回答也许能帮你做决定。</p>
+    </div>
+    <div class="faq">
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">孩子比较慢热，参加母爱儿欢活动会不会不适应？<span class="arw" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>我们每场活动都预留了热身环节，导师不会催促孩子立刻参与。慢热的孩子可以先在旁边观察，母爱儿欢的做法是给他一个安全的角落，等他愿意再加入。家长也可以提前告知孩子的性格，我们会做针对性准备。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">活动适合多大的孩子？<span class="arw" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>大多数亲子活动面向 3–10 岁家庭，每场活动的详情页都会标注建议年龄。成长课程则按家庭整体设计，不以孩子年龄作为唯一标准，更看重家庭当下的相处状态。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">只有妈妈可以参加吗？<span class="arw" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>不是。母爱儿欢欢迎父亲、祖辈或其他主要照护者参与。我们保留「妈妈时段」是因为许多妈妈在活动里也需要被照顾，但并不限定参与者身份，家庭怎么舒服就怎么来。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">课程和活动可以在线回看吗？<span class="arw" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>线上成长课程提供 180 天内回看，线下活动则以现场体验为主。母爱儿欢会提供活动后的家庭延伸建议，方便把当天的体验带回家继续。</div></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何加入母爱儿欢的共育社群？<span class="arw" aria-hidden="true">+</span></button>
+        <div class="faq-a"><div>可以通过页面底部的订阅入口留下联系方式，或参加任意一场线下活动后由导师邀请进入城市社群。社群以分享日常为主，拒绝排名与比较。</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 评论互动 -->
+<section id="join">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Community</span>
+      <h2>说说你和孩子的陪伴时刻</h2>
+      <p>留言会展示在本页，母爱儿欢会定期挑选真实片段收录进「陪伴故事」栏目。</p>
+    </div>
+    <div class="grid grid-2" style="align-items:start;">
+      <div class="comment-box">
+        <label for="commentText" style="font-weight:700;display:block;margin-bottom:.5rem;">写下你的故事</label>
+        <textarea id="commentText" placeholder="例如：今天和孩子一起在阳台种下了薄荷，他每隔十分钟就要看一眼……" maxlength="200"></textarea>
+        <div class="comment-row">
+          <span style="font-size:.8rem;color:var(--ink-2);">最多 200 字，请勿填写个人隐私信息</span>
+          <button class="btn btn-primary" id="submitComment" type="button">发布留言</button>
+        </div>
+        <ul class="comment-list" id="commentList">
+          <li><strong>小满妈妈</strong>第一次参加母爱儿欢的森林手账活动，孩子回家路上一直在讲树叶的形状，比我预想的热闹多了。</li>
+          <li><strong>阿禾</strong>收藏了自然观察套装，准备寒假和孩子一起认小区里的树。</li>
+        </ul>
+      </div>
+      <div class="cta" style="text-align:left;">
+        <h2>加入母爱儿欢共育计划</h2>
+        <p>留下邮箱，我们会发送本月活动日历、成长课程安排与家庭陪伴手册节选。不频繁打扰，可随时退出。</p>
+        <form class="sub-form" id="subForm" onsubmit="return false;">
+          <label for="subEmail" class="skip">邮箱地址</label>
+          <input id="subEmail" type="email" placeholder="你的邮箱地址" autocomplete="email" required>
+          <button type="submit">订阅</button>
+        </form>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:1rem;">
+          <button class="btn btn-ghost" id="openSubmit" type="button" style="background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35);">投稿亲子故事</button>
+          <button class="btn btn-ghost" id="copyLink" type="button" style="background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.35);">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">母爱儿欢</div>
+        <p style="margin:0;">母爱儿欢专注亲子成长与家庭陪伴，通过亲子活动、成长课程与社区共育，让母亲与孩子在真实生活里相互看见。</p>
+      </div>
+      <div>
+        <h4>探索</h4>
+        <ul>
+          <li><a href="#about">品牌理念</a></li>
+          <li><a href="#events">亲子活动</a></li>
+          <li><a href="#courses">成长课程</a></li>
+          <li><a href="#life">家庭好物</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#stories">陪伴故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">留言互动</a></li>
+          <li><a href="#join">共育计划</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>合作邮箱：hello@muaierhuan.com</li>
+          <li>工作时间：周一至周五 9:30–18:00</li>
+          <li>共育空间：26 城线下站点</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 母爱儿欢 · 亲子成长陪伴品牌</span>
+      <span>本站内容为品牌官方展示，活动信息请以实际通知为准</span>
+    </div>
+  </div>
+</footer>
+
+<div class="float-stack">
+  <button class="fab" id="toTop" aria-label="回到顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" id="closeSubmit" aria-label="关闭投稿弹窗">×</button>
+    <h3 id="submitTitle">投稿你的亲子故事</h3>
+    <p>被选中的故事将出现在母爱儿欢「陪伴故事」栏目，我们会提前与你确认细节。</p>
+    <label for="storyTitle" class="skip">故事标题</label>
+    <input id="storyTitle" type="text" placeholder="给故事起个名字">
+    <label for="storyContent" class="skip">故事内容</label>
+    <textarea id="storyContent" rows="4" placeholder="简单写下那个让你印象深刻的陪伴瞬间"></textarea>
+    <label for="storyContact" class="skip">联系方式</label>
+    <input id="storyContact" type="text" placeholder="留下邮箱或手机，方便我们联系">
+    <button class="btn btn-primary" id="sendStory" type="button" style="width:100%;justify-content:center;">提交投稿</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close" id="closeReport" aria-label="关闭反馈弹窗">×</button>
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>感谢你帮助母爱儿欢做得更好，我们会尽快处理。</p>
+    <textarea id="reportText" rows="4" placeholder="请描述你遇到的问题或建议"></textarea>
+    <button class="btn btn-primary" id="sendReport" type="button" style="width:100%;justify-content:center;">提交反馈</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"母爱儿欢",
+  "alternateName":"母爱儿欢亲子成长陪伴品牌",
+  "url":"https://www.muaierhuan.com/",
+  "description":"母爱儿欢是专注亲子成长与家庭陪伴的生活方式品牌，提供亲子活动、成长课程、社区共育与家庭好物。",
+  "foundingDate":"2018",
+  "areaServed":"中国",
+  "email":"hello@muaierhuan.com",
+  "sameAs":[]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"母爱儿欢",
+  "url":"https://www.muaierhuan.com/",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.muaierhuan.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"FAQPage",
+  "mainEntity":[
+    {"@type":"Question","name":"孩子比较慢热，参加母爱儿欢活动会不会不适应？","acceptedAnswer":{"@type":"Answer","text":"每场活动都预留热身环节，导师不会催促，慢热的孩子可以先观察，家长可提前告知孩子性格。"}},
+    {"@type":"Question","name":"活动适合多大的孩子？","acceptedAnswer":{"@type":"Answer","text":"大多数亲子活动面向3–10岁家庭，成长课程按家庭整体设计，更看重家庭当下的相处状态。"}},
+    {"@type":"Question","name":"只有妈妈可以参加吗？","acceptedAnswer":{"@type":"Answer","text":"不是，母爱儿欢欢迎父亲、祖辈或其他主要照护者参与，家庭怎么舒服就怎么来。"}},
+    {"@type":"Question","name":"如何加入母爱儿欢的共育社群？","acceptedAnswer":{"@type":"Answer","text":"可通过页面底部订阅入口留下联系方式，或参加线下活动后由导师邀请进入城市社群。"}}
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // Toast
+  function toast(msg){
+    var t=document.getElementById("toast");
+    if(!t)return;
+    t.textContent=msg;
+    t.classList.add("show");
+    clearTimeout(t._timer);
+    t._timer=setTimeout(function(){t.classList.remove("show");},2200);
+  }
+
+  // 移动端导航折叠
+  var burger=document.getElementById("burger"),
+      panel=document.getElementById("mobilePanel");
+  if(burger&&panel){
+    burger.addEventListener("click",function(){
+      var open=panel.classList.toggle("show");
+      burger.classList.toggle("open",open);
+      burger.setAttribute("aria-expanded",open?"true":"false");
+    });
+    panel.querySelectorAll("a").forEach(function(a){
+      a.addEventListener("click",function(){
+        panel.classList.remove("show");
+        burger.classList.remove("open");
+        burger.setAttribute("aria-expanded","false");
+      });
+    });
+  }
+
+  // 活动筛选
+  var chips=document.querySelectorAll(".chip"),
+      events=Array.prototype.slice.call(document.querySelectorAll("#eventGrid .event")),
+      eventEmpty=document.getElementById("eventEmpty");
+  function applyFilter(cat){
+    var shown=0;
+    events.forEach(function(ev){
+      var ok=(cat==="all"||ev.getAttribute("data-cat")===cat);
+      ev.style.display=ok?"":"none";
+      if(ok)shown++;
+    });
+    eventEmpty.style.display=shown?"none":"block";
+  }
+  chips.forEach(function(c){
+    c.addEventListener("click",function(){
+      chips.forEach(function(x){x.classList.remove("active");});
+      c.classList.add("active");
+      applyFilter(c.getAttribute("data-filter"));
+    });
+  });
+
+  // 搜索过滤
+  var searchInput=document.getElementById("searchInput"),
+      searchBtn=document.getElementById("searchBtn");
+  function doSearch(){
+    var q=(searchInput.value||"").trim().toLowerCase();
+    var shown=0;
+    events.forEach(function(ev){
+      ev.classList.remove("hit");
+      if(!q){
+        ev.style.display="";
+        shown++;
+        return;
+      }
+      var text=(ev.getAttribute("data-search")+" "+ev.textContent).toLowerCase();
+      var ok=text.indexOf(q)>-1;
+      ev.style.display=ok?"":"none";
+      if(ok){ev.classList.add("hit");shown++;}
+    });
+    eventEmpty.style.display=shown?"none":"block";
+    chips.forEach(function(x){x.classList.remove("active");});
+    if(q){
+      var all=document.querySelector('.chip[data-filter="all"]');
+      if(all)all.classList.add("active");
+      document.getElementById("events").scrollIntoView({behavior:"smooth",block:"start"});
+      toast(shown?("找到 "+shown+" 场匹配活动"):"未找到匹配活动，试试其他关键词");
+    }else{
+      toast("已清除搜索");
+    }
+  }
+  if(searchBtn)searchBtn.addEventListener("click",doSearch);
+  if(searchInput)searchInput.addEventListener("keydown",function(e){
+    if(e.key==="Enter"){e.preventDefault();doSearch();}
+  });
+
+  // 点赞
+  document.querySelectorAll(".like").forEach(function(btn){
+    btn.addEventListener("click",function(){
+      var n=parseInt(btn.getAttribute("data-count")||"0",10);
+      var liked=btn.classList.toggle("on");
+      n+=liked?1:-1;
+      btn.setAttribute("data-count",String(n));
+      btn.textContent="赞 "+n;
+      btn.setAttribute("aria-pressed",liked?"true":"false");
+      toast(liked?"感谢喜欢这份母爱儿欢好物":"已取消点赞");
+    });
+  });
+
+  // 收藏状态切换
+  document.querySelectorAll(".fav").forEach(function(btn){
+    btn.setAttribute("aria-pressed","false");
+    btn.addEventListener("click",function(){
+      var on=btn.classList.toggle("on");
+      btn.setAttribute("aria-pressed",on?"true":"false");
+      btn.textContent=on?"已收藏":"收藏";
+      toast(on?"已收藏该好物":"已取消收藏");
+    });
+  });
+
+  // FAQ 展开折叠
+  document.querySelectorAll(".faq-item").forEach(function(item){
+    var q=item.querySelector(".faq-q"),a=item.querySelector(".faq-a");
+    q.addEventListener("click",function(){
+      var open=item.classList.toggle("open");
+      q.setAttribute("aria-expanded",open?"true":"false");
+      a.style.maxHeight=open?(a.scrollHeight+"px"):"0px";
+    });
+  });
+
+  // 评论发布
+  var commentText=document.getElementById("commentText"),
+      commentList=document.getElementById("commentList"),
+      submitComment=document.getElementById("submitComment");
+  if(submitComment){
+    submitComment.addEventListener("click",function(){
+      var v=(commentText.value||"").trim();
+      if(v.length<4){toast("留言至少写 4 个字哦");return;}
+      var li=document.createElement("li");
+      var strong=document.createElement("strong");
+      strong.textContent="访客";
+      li.appendChild(strong);
+      li.appendChild(document.createTextNode(v));
+      commentList.insertBefore(li,commentList.firstChild);
+      commentText.value="";
+      toast("留言已发布，感谢分享你的陪伴时刻");
+    });
+  }
+
+  // 订阅表单
+  var subForm=document.getElementById("subForm"),
+      formMsg=document.getElementById("formMsg");
+  if(subForm){
+    subForm.addEventListener("submit",function(e){
+      e.preventDefault();
+      var email=document.getElementById("subEmail").value.trim();
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){
+        formMsg.textContent="请输入有效的邮箱地址";
+        return;
+      }
+      formMsg.textContent="订阅成功，本月活动日历将发送至 "+email;
+      subForm.reset();
+      toast("订阅成功，欢迎加入母爱儿欢");
+    });
+  }
+
+  // 复制链接
+  var copyBtn=document.getElementById("copyLink");
+  if(copyBtn){
+    copyBtn.addEventListener("click",function(){
+      var url=window.location.href;
+      function done(){toast("页面链接已复制");}
+      function fail(){toast("复制失败，请手动复制浏览器地址栏");}
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(done,fail);
+      }else{
+        try{
+          var ta=document.createElement("textarea");
+          ta.value=url;ta.style.position="fixed";ta.style.opacity="0";
+          document.body.appendChild(ta);ta.select();
+          var ok=document.execCommand("copy");
+          document.body.removeChild(ta);
+          ok?done():fail();
+        }catch(err){fail();}
+      }
+    });
+  }
+
+  // 弹窗
+  function openModal(id){var m=document.getElementById(id);if(m)m.classList.add("show");}
+  function closeModal(id){var m=document.getElementById(id);if(m)m.classList.remove("show");}
+  document.getElementById("openSubmit").addEventListener("click",function(){openModal("submitModal");});
+  document.getElementById("closeSubmit").addEventListener("click",function(){closeModal("submitModal");});
+  document.getElementById("closeReport").addEventListener("click",function(){closeModal("reportModal");});
+  document.querySelectorAll(".modal-mask").forEach(function(mask){
+    mask.addEventListener("click",function(e){
+      if(e.target===mask)mask.classList.remove("show");
+    });
+  });
+  document.addEventListener("keydown",function(e){
+    if(e.key==="Escape"){
+      document.querySelectorAll(".modal-mask.show").forEach(function(m){m.classList.remove("show");});
+    }
+  });
+  document.getElementById("sendStory").addEventListener("click",function(){
+    var t=document.getElementById("storyTitle").value.trim();
+    var c=document.getElementById("storyContent").value.trim();
+    var ct=document.getElementById("storyContact").value.trim();
+    if(!t||!c||!ct){toast("请把标题、内容和联系方式填写完整");return;}
+    closeModal("submitModal");
+    document.getElementById("storyTitle").value="";
+    document.getElementById("storyContent").value="";
+    document.getElementById("storyContact").value="";
+    toast("投稿已收到，母爱儿欢会尽快与你联系");
+  });
+  document.getElementById("sendReport").addEventListener("click",function(){
+    closeModal("reportModal");
+    document.getElementById("reportText").value="";
+    toast("反馈已提交，感谢你帮助母爱儿欢改进");
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById("toTop");
+  window.addEventListener("scroll",function(){
+    if(window.scrollY>420){toTop.classList.add("show");}
+    else{toTop.classList.remove("show");}
+  },{passive:true});
+  toTop.addEventListener("click",function(){
+    window.scrollTo({top:0,behavior:"smooth"});
+  });
+
+})();
+</script>
+</body>
+  </html>
